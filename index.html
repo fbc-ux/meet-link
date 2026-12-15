@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Colloquio</title>
+<script>
+  // Porta alla sala d'attesa mantenendo i parametri (es. ?t=...).
+  var APP = 'https://script.google.com/macros/s/AKfycbwoOYNwMxAi1kbsQCYy-auDz0xmL-X6q9iGbXpLxTtPxeDDlO3J_hcDE1rEXe6-3FtL/exec';
+  var dest = APP + location.search + location.hash;
+  location.replace(dest);
+</script>
+</head>
+<body style="font-family:system-ui,sans-serif;text-align:center;padding:3em 1em">
+<p>Apertura della sala d'attesa…</p>
+<p><a id="go" href="https://script.google.com/macros/s/AKfycbwoOYNwMxAi1kbsQCYy-auDz0xmL-X6q9iGbXpLxTtPxeDDlO3J_hcDE1rEXe6-3FtL/exec">Se non si apre, tocca qui</a></p>
+<script>document.getElementById('go').href = dest;</script>
+</body>
+</html>
